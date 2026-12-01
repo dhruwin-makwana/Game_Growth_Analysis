@@ -149,6 +149,6 @@ Normalized weights across active formats, pruned low-impact formats contributing
 ## Repository Contents
 
 * `README.md` — End-to-end documentation of the SQL pipeline, statistical methodology, and Excel optimization/planning models.
-* `*.sql` — PostgreSQL scripts covering structural cleaning, source reconciliation, post-D30 revenue scaling views, step-multiplier backtesting, and baseline metric extraction.
+* `Scripts Folder` — PostgreSQL scripts covering structural cleaning, source reconciliation, post-D30 revenue scaling views, step-multiplier backtesting, and baseline metric extraction.
 * `Plan_&_Spend_Allocation_Mode_Template.xlsx` — Formula-driven nonlinear budget allocation workbook (inputs zeroed out to preserve model mechanics without exposing proprietary data).
 * `Creatives_Planner_Template.xlsx` — Formula-driven impression forecasting, wear-out calculation, format allocation, and batch scheduling workbook (inputs zeroed out).
